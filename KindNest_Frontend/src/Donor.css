@@ -1,0 +1,1258 @@
+.donor-dashboard {
+  min-height: 100vh;
+  color: #1b1c1a;
+  background: #fbf9f5;
+}
+
+.donor-main {
+  width: min(100% - 40px, 1320px);
+  margin: 0 auto;
+  padding: 98px 0 42px;
+}
+
+.donor-welcome {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 32px;
+  padding: 28px 32px;
+  border: 1px solid rgba(146, 121, 115, 0.1);
+  border-radius: 22px;
+  background:
+    radial-gradient(ellipse at 92% 20%, rgba(160, 240, 240, 0.35), transparent 42%),
+    linear-gradient(110deg, #f3eee8 0%, #fbf8f3 60%, #e8f7f4 100%);
+}
+
+.donor-welcome__content {
+  min-width: 0;
+  max-width: 760px;
+}
+
+.donor-member-badges,
+.donor-period-control,
+.donor-period-tabs,
+.donor-welcome__actions,
+.donor-button,
+.donor-panel-heading,
+.donor-panel-tag,
+.donor-urgent-tag,
+.donor-priority-meta,
+.donor-priority-bottom,
+.donor-ledger-assurance,
+.donor-ledger-filters,
+.donor-payment-type,
+.donor-status-pill,
+.donor-ledger-footer,
+.donor-pagination,
+.donor-escrow-banner {
+  display: flex;
+  align-items: center;
+}
+
+.donor-member-badges {
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.donor-member-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 6px 10px;
+  border-radius: 999px;
+  color: #006947;
+  background: #e2f2eb;
+  font-size: 10px;
+  font-weight: 700;
+}
+
+.donor-member-badge .material-symbols-outlined {
+  font-size: 14px;
+}
+
+.donor-member-badge--teal {
+  color: #006a6a;
+  background: #d7f4f2;
+}
+
+.donor-member-since {
+  color: #8c716c;
+  font-size: 10px;
+}
+
+.donor-welcome__email {
+  margin: 4px 0 0;
+  color: #604a46;
+  font-size: 12px;
+}
+
+.donor-profile-error {
+  margin: 8px 0 0;
+  color: #a83223;
+  font-size: 12px;
+}
+
+.donor-welcome h1 {
+  margin: 14px 0 5px;
+  font-size: clamp(24px, 3vw, 32px);
+  line-height: 1.2;
+  letter-spacing: -0.04em;
+}
+
+.donor-welcome h1 span {
+  color: #a83223;
+}
+
+.donor-welcome__description {
+  max-width: 660px;
+  margin: 0;
+  color: #604a46;
+  font-size: 13px;
+  line-height: 1.6;
+}
+
+.donor-period-control {
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 17px;
+}
+
+.donor-period-tabs {
+  gap: 3px;
+  padding: 4px;
+  border-radius: 10px;
+  background: rgba(228, 226, 222, 0.75);
+}
+
+.donor-period-tabs button {
+  min-height: 31px;
+  padding: 0 12px;
+  border: 0;
+  border-radius: 7px;
+  color: #604a46;
+  background: transparent;
+  font-size: 10px;
+  font-weight: 600;
+}
+
+.donor-period-tabs button.is-active {
+  color: #1b1c1a;
+  background: #fff;
+  box-shadow: 0 1px 3px rgba(44, 35, 29, 0.12);
+}
+
+.donor-reconciled {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  color: #806b65;
+  font-size: 10px;
+}
+
+.donor-reconciled .material-symbols-outlined {
+  font-size: 14px;
+}
+
+.donor-welcome__actions {
+  flex: 0 0 270px;
+  flex-direction: column;
+  align-items: stretch;
+  gap: 9px;
+}
+
+.donor-button {
+  justify-content: center;
+  gap: 8px;
+  min-height: 44px;
+  padding: 10px 15px;
+  border: 1px solid transparent;
+  border-radius: 10px;
+  font-size: 11px;
+  font-weight: 700;
+  text-align: center;
+  cursor: pointer;
+  transition: transform 160ms ease, box-shadow 160ms ease, background 160ms ease;
+}
+
+.donor-button:hover {
+  transform: translateY(-1px);
+}
+
+.donor-button .material-symbols-outlined {
+  font-size: 17px;
+}
+
+.donor-button--primary {
+  color: #fff;
+  background: #a83223;
+  box-shadow: 0 5px 12px rgba(168, 50, 35, 0.17);
+}
+
+.donor-button--primary:hover {
+  background: #8e2d21;
+}
+
+.donor-button--light {
+  border-color: rgba(146, 121, 115, 0.14);
+  color: #006a6a;
+  background: rgba(255, 255, 255, 0.75);
+}
+
+.donor-button--light:hover {
+  background: #fff;
+}
+
+.donor-demo-notice {
+  display: flex;
+  align-items: flex-start;
+  gap: 7px;
+  max-width: 760px;
+  margin: 12px 0 0;
+  color: #806b65;
+  font-size: 10px;
+  line-height: 1.5;
+}
+
+.donor-demo-notice .material-symbols-outlined {
+  flex: 0 0 auto;
+  color: #016a6a;
+  font-size: 15px;
+}
+
+.donor-metrics {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 14px;
+  margin-top: 18px;
+}
+
+.donor-metric-card,
+.donor-panel {
+  border: 1px solid rgba(146, 121, 115, 0.12);
+  border-radius: 16px;
+  background: #fff;
+  box-shadow: 0 4px 14px rgba(72, 49, 35, 0.035);
+}
+
+.donor-metric-card {
+  display: flex;
+  min-height: 145px;
+  flex-direction: column;
+  justify-content: space-between;
+  padding: 16px;
+}
+
+.donor-metric-card__top {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+.donor-metric-card__icon {
+  display: grid;
+  width: 34px;
+  height: 34px;
+  place-items: center;
+  border-radius: 10px;
+}
+
+.donor-metric-card__icon .material-symbols-outlined {
+  font-size: 19px;
+}
+
+.donor-metric-card__icon.coral {
+  color: #a83223;
+  background: #ffebe7;
+}
+
+.donor-metric-card__icon.teal {
+  color: #006a6a;
+  background: #d7f4f2;
+}
+
+.donor-metric-card__icon.green {
+  color: #006947;
+  background: #d7f7e9;
+}
+
+.donor-metric-card__icon.neutral {
+  color: #604a46;
+  background: #efeeea;
+}
+
+.donor-metric-card__badge {
+  padding: 5px 8px;
+  border-radius: 999px;
+  color: #006947;
+  background: #e1f3eb;
+  font-size: 9px;
+  font-weight: 700;
+}
+
+.donor-eyebrow {
+  display: block;
+  margin-bottom: 5px;
+  color: #806b65;
+  font-size: 9px;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.donor-metric-card__value {
+  display: block;
+  color: #1b1c1a;
+  font-size: clamp(24px, 2.5vw, 30px);
+  line-height: 1.1;
+  letter-spacing: -0.045em;
+}
+
+.donor-metric-card__note {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  margin: 7px 0 0;
+  color: #006947;
+  font-size: 9px;
+}
+
+.donor-metric-card__note .material-symbols-outlined {
+  font-size: 13px;
+}
+
+.donor-overview-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1.35fr) minmax(360px, 0.95fr);
+  gap: 18px;
+  margin-top: 20px;
+}
+
+.donor-panel {
+  min-width: 0;
+  padding: 20px;
+}
+
+.donor-panel-heading {
+  justify-content: space-between;
+  gap: 16px;
+}
+
+.donor-panel-heading h2 {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin: 0;
+  font-size: 17px;
+  line-height: 1.3;
+  letter-spacing: -0.025em;
+}
+
+.donor-panel-heading h2 > .material-symbols-outlined {
+  color: #a83223;
+  font-size: 18px;
+}
+
+.donor-panel-heading p {
+  margin: 4px 0 0;
+  color: #806b65;
+  font-size: 10px;
+  line-height: 1.5;
+}
+
+.donor-panel-tag,
+.donor-urgent-tag {
+  flex: 0 0 auto;
+  gap: 4px;
+  padding: 6px 9px;
+  border-radius: 999px;
+  color: #604a46;
+  background: #f2efeb;
+  font-size: 9px;
+  font-weight: 600;
+}
+
+.donor-panel-tag .material-symbols-outlined {
+  color: #006a6a;
+  font-size: 13px;
+}
+
+.donor-panel-tag--green {
+  color: #006947;
+  background: #e1f3eb;
+}
+
+.donor-panel-tag--green .material-symbols-outlined {
+  color: #006947;
+}
+
+.donor-breakdown-bar {
+  display: flex;
+  overflow: hidden;
+  height: 9px;
+  margin: 19px 0 15px;
+  border-radius: 99px;
+  background: #efeeea;
+}
+
+.donor-breakdown-bar span {
+  display: block;
+  height: 100%;
+}
+
+.donor-breakdown-bar .coral,
+.donor-category-dot.coral {
+  background: #b43827;
+}
+
+.donor-breakdown-bar .teal,
+.donor-category-dot.teal {
+  background: #016a6a;
+}
+
+.donor-breakdown-bar .green,
+.donor-category-dot.green {
+  background: #006947;
+}
+
+.donor-category-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 10px;
+}
+
+.donor-category-card {
+  min-width: 0;
+  padding: 12px;
+  border-radius: 12px;
+  background: #f5f3ef;
+}
+
+.donor-category-dot {
+  display: inline-block;
+  width: 8px;
+  height: 8px;
+  flex: 0 0 auto;
+  border-radius: 50%;
+}
+
+.donor-category-card > .donor-category-dot {
+  margin-right: 6px;
+}
+
+.donor-category-card strong {
+  color: #604a46;
+  font-size: 9px;
+  line-height: 1.4;
+}
+
+.donor-category-card b {
+  display: block;
+  margin-top: 7px;
+  font-size: 16px;
+  letter-spacing: -0.025em;
+}
+
+.donor-category-card small {
+  display: block;
+  margin-top: 3px;
+  color: #806b65;
+  font-size: 9px;
+}
+
+.donor-ledger-assurance {
+  justify-content: space-between;
+  gap: 10px;
+  margin-top: 16px;
+  padding: 10px 12px;
+  border-radius: 10px;
+  background: #f5f7f3;
+  font-size: 9px;
+}
+
+.donor-ledger-assurance > span {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  min-width: 0;
+  color: #604a46;
+}
+
+.donor-ledger-assurance .material-symbols-outlined {
+  color: #006947;
+  font-size: 14px;
+}
+
+.donor-ledger-assurance a,
+.donor-text-link {
+  color: #006a6a;
+  font-size: 9px;
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+.donor-priority {
+  display: flex;
+  flex-direction: column;
+}
+
+.donor-urgent-tag {
+  color: #a83223;
+  background: #ffebe7;
+}
+
+.donor-priority-list {
+  display: grid;
+  gap: 10px;
+  margin-top: 14px;
+}
+
+.donor-priority-card {
+  padding: 12px;
+  border: 1px solid rgba(146, 121, 115, 0.1);
+  border-radius: 12px;
+  background: #f8f6f2;
+}
+
+.donor-priority-meta {
+  justify-content: space-between;
+  gap: 10px;
+  color: #a83223;
+  font-size: 9px;
+}
+
+.donor-priority-meta b {
+  flex: 0 0 auto;
+  color: #604a46;
+  font-weight: 600;
+}
+
+.donor-priority-card h3 {
+  margin: 5px 0 9px;
+  font-size: 12px;
+  line-height: 1.4;
+}
+
+.donor-priority-progress {
+  overflow: hidden;
+  height: 6px;
+  border-radius: 99px;
+  background: #e9e6e1;
+}
+
+.donor-priority-progress span {
+  display: block;
+  height: 100%;
+  border-radius: inherit;
+  background: #b43827;
+}
+
+.donor-priority-card:nth-child(2) .donor-priority-progress span {
+  background: #016a6a;
+}
+
+.donor-priority-bottom {
+  justify-content: space-between;
+  gap: 8px;
+  margin-top: 8px;
+  color: #806b65;
+  font-size: 9px;
+}
+
+.donor-priority-bottom a,
+.donor-text-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 3px;
+  color: #006a6a;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.donor-priority-bottom a .material-symbols-outlined,
+.donor-text-link .material-symbols-outlined,
+.donor-impact-card__body a .material-symbols-outlined {
+  font-size: 14px;
+}
+
+.donor-text-link {
+  justify-content: center;
+  margin-top: auto;
+  padding-top: 13px;
+}
+
+.donor-impact {
+  margin-top: 20px;
+}
+
+.donor-impact-heading {
+  align-items: flex-start;
+}
+
+.donor-impact-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 14px;
+  margin-top: 16px;
+}
+
+.donor-impact-card {
+  min-width: 0;
+  overflow: hidden;
+  border: 1px solid rgba(146, 121, 115, 0.1);
+  border-radius: 14px;
+  background: #f7f5f1;
+}
+
+.donor-impact-card__top {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  padding: 12px 13px;
+}
+
+.donor-impact-avatar {
+  display: grid;
+  width: 34px;
+  height: 34px;
+  flex: 0 0 auto;
+  place-items: center;
+  border-radius: 50%;
+  color: #a83223;
+  background: #ffdad4;
+  font-size: 10px;
+  font-weight: 700;
+}
+
+.donor-impact-card:nth-child(2) .donor-impact-avatar {
+  color: #006a6a;
+  background: #a0f0f0;
+}
+
+.donor-impact-card__top > div {
+  display: grid;
+  min-width: 0;
+  gap: 2px;
+}
+
+.donor-impact-card__top strong {
+  overflow: hidden;
+  font-size: 10px;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.donor-impact-card__top > div span {
+  color: #806b65;
+  font-size: 9px;
+}
+
+.donor-sample-label {
+  margin-left: auto;
+  padding: 5px 7px;
+  border-radius: 999px;
+  color: #604a46;
+  background: #fff;
+  font-size: 8px;
+  white-space: nowrap;
+}
+
+.donor-impact-image-link {
+  position: relative;
+  display: block;
+  overflow: hidden;
+  height: 210px;
+  margin: 0 13px;
+  border-radius: 10px;
+  background: #e4e2de;
+}
+
+.donor-impact-image-link img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 220ms ease;
+}
+
+.donor-impact-image-link:hover img {
+  transform: scale(1.025);
+}
+
+.donor-impact-image-link > span {
+  position: absolute;
+  right: 8px;
+  bottom: 8px;
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  padding: 5px 8px;
+  border-radius: 999px;
+  color: #fff;
+  background: rgba(27, 28, 26, 0.76);
+  font-size: 8px;
+}
+
+.donor-impact-image-link > span .material-symbols-outlined {
+  font-size: 12px;
+}
+
+.donor-impact-card__body {
+  padding: 12px 13px 14px;
+}
+
+.donor-impact-card__body h3 {
+  margin: 0;
+  font-size: 12px;
+}
+
+.donor-impact-card__body p {
+  display: -webkit-box;
+  overflow: hidden;
+  margin: 5px 0 9px;
+  color: #806b65;
+  font-size: 9px;
+  line-height: 1.55;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 2;
+}
+
+.donor-impact-card__body a {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  color: #006a6a;
+  font-size: 9px;
+  font-weight: 700;
+}
+
+.donor-ledger {
+  margin-top: 20px;
+  scroll-margin-top: 88px;
+}
+
+.donor-ledger-heading {
+  align-items: flex-start;
+  flex-wrap: wrap;
+}
+
+.donor-ledger-filters {
+  flex-wrap: wrap;
+  justify-content: flex-end;
+  gap: 6px;
+}
+
+.donor-ledger-filters button {
+  min-height: 29px;
+  padding: 0 10px;
+  border: 1px solid transparent;
+  border-radius: 999px;
+  color: #604a46;
+  background: #f2efeb;
+  font-size: 9px;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.donor-ledger-filters button.is-active {
+  border-color: rgba(1, 106, 106, 0.18);
+  color: #006a6a;
+  background: #e3f4f1;
+}
+
+.donor-table-wrap {
+  overflow-x: auto;
+  margin-top: 16px;
+  border: 1px solid rgba(146, 121, 115, 0.11);
+  border-radius: 12px;
+}
+
+.donor-table {
+  width: 100%;
+  min-width: 990px;
+  border-collapse: collapse;
+  text-align: left;
+}
+
+.donor-table th {
+  padding: 12px 11px;
+  color: #806b65;
+  background: #f7f5f1;
+  font-size: 8px;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  white-space: nowrap;
+}
+
+.donor-table td {
+  padding: 12px 11px;
+  border-top: 1px solid rgba(146, 121, 115, 0.1);
+  color: #604a46;
+  font-size: 9px;
+  vertical-align: middle;
+}
+
+.donor-table td > strong,
+.donor-table td > small,
+.donor-table td > time {
+  display: block;
+}
+
+.donor-table td > strong {
+  max-width: 190px;
+  color: #1b1c1a;
+  font-size: 9px;
+  line-height: 1.45;
+}
+
+.donor-table td > small {
+  margin-top: 3px;
+  color: #806b65;
+  font-size: 8px;
+  line-height: 1.4;
+}
+
+.donor-table td > time {
+  color: #1b1c1a;
+  font-size: 9px;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.donor-table-amount {
+  color: #1b1c1a !important;
+  font-size: 12px !important;
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+.donor-payment-type {
+  gap: 5px;
+  color: #604a46;
+  font-size: 8px;
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+.donor-payment-type .donor-category-dot {
+  width: 7px;
+  height: 7px;
+  background: #b43827;
+}
+
+.donor-payment-type.goods .donor-category-dot {
+  background: #016a6a;
+}
+
+.donor-payment-type.recurring .donor-category-dot {
+  background: #006947;
+}
+
+.donor-status-pill {
+  justify-content: center;
+  gap: 4px;
+  width: max-content;
+  max-width: 140px;
+  padding: 6px 8px;
+  border-radius: 999px;
+  color: #006947;
+  background: #e1f3eb;
+  font-size: 8px;
+  line-height: 1.3;
+}
+
+.donor-status-pill .material-symbols-outlined {
+  flex: 0 0 auto;
+  font-size: 12px;
+}
+
+.donor-record-link {
+  display: inline-block;
+  padding: 5px 7px;
+  border-radius: 6px;
+  color: #006a6a;
+  background: #e3f4f1;
+  font-size: 8px;
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+.donor-empty-ledger {
+  padding: 30px !important;
+  color: #806b65 !important;
+  text-align: center;
+}
+
+.donor-ledger-footer {
+  justify-content: space-between;
+  gap: 12px;
+  margin-top: 12px;
+  color: #806b65;
+  font-size: 9px;
+}
+
+.donor-pagination {
+  gap: 6px;
+}
+
+.donor-pagination button {
+  min-height: 29px;
+  padding: 0 9px;
+  border: 1px solid rgba(146, 121, 115, 0.14);
+  border-radius: 7px;
+  color: #604a46;
+  background: #fff;
+  font-size: 9px;
+}
+
+.donor-pagination button:disabled {
+  color: #b9aaa5;
+  background: #f5f3ef;
+  cursor: not-allowed;
+}
+
+.donor-pagination > span {
+  min-width: 38px;
+  text-align: center;
+}
+
+.donor-escrow-banner {
+  gap: 14px;
+  margin-top: 20px;
+  padding: 20px 24px;
+  border-radius: 16px;
+  color: #fff;
+  background: #006a6a;
+  box-shadow: 0 7px 18px rgba(0, 106, 106, 0.13);
+}
+
+.donor-escrow-banner__icon {
+  display: grid;
+  width: 42px;
+  height: 42px;
+  flex: 0 0 auto;
+  place-items: center;
+  border-radius: 12px;
+  color: #6ffbbe;
+  background: rgba(255, 255, 255, 0.14);
+}
+
+.donor-escrow-banner__icon .material-symbols-outlined {
+  font-size: 22px;
+}
+
+.donor-escrow-banner > div {
+  flex: 1;
+  min-width: 0;
+}
+
+.donor-escrow-banner h2 {
+  margin: 0;
+  font-size: 14px;
+}
+
+.donor-escrow-banner p {
+  max-width: 760px;
+  margin: 4px 0 0;
+  color: rgba(255, 255, 255, 0.84);
+  font-size: 9px;
+  line-height: 1.55;
+}
+
+.donor-escrow-banner > a {
+  flex: 0 0 auto;
+  padding: 10px 13px;
+  border-radius: 8px;
+  color: #006a6a;
+  background: #fff;
+  font-size: 9px;
+  font-weight: 700;
+}
+
+.donor-dashboard button:focus-visible,
+.donor-dashboard a:focus-visible {
+  outline: 3px solid rgba(1, 106, 106, 0.42);
+  outline-offset: 3px;
+}
+
+@media (max-width: 1050px) {
+  .donor-overview-grid {
+    grid-template-columns: minmax(0, 1fr) minmax(310px, 0.9fr);
+    gap: 14px;
+  }
+
+  .donor-welcome {
+    gap: 20px;
+    padding: 25px;
+  }
+
+  .donor-welcome__actions {
+    flex-basis: 240px;
+  }
+}
+
+@media (max-width: 800px) {
+  .donor-main {
+    width: min(100% - 32px, 700px);
+    padding-top: 88px;
+  }
+
+  .donor-welcome {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .donor-welcome__actions {
+    width: 100%;
+    flex-basis: auto;
+    flex-direction: row;
+  }
+
+  .donor-button {
+    flex: 1;
+  }
+
+  .donor-metrics {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 10px;
+  }
+
+  .donor-metric-card {
+    min-height: 135px;
+  }
+
+  .donor-overview-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .donor-impact-image-link {
+    height: 190px;
+  }
+}
+
+@media (max-width: 560px) {
+  .donor-main {
+    width: min(100% - 24px, 520px);
+    padding: 82px 0 24px;
+  }
+
+  .donor-welcome {
+    gap: 18px;
+    padding: 20px 17px;
+    border-radius: 17px;
+  }
+
+  .donor-member-badges {
+    gap: 6px;
+  }
+
+  .donor-member-badge {
+    padding: 5px 8px;
+    font-size: 8px;
+  }
+
+  .donor-member-since {
+    width: 100%;
+    font-size: 9px;
+  }
+
+  .donor-welcome h1 {
+    margin-top: 11px;
+    font-size: 25px;
+  }
+
+  .donor-welcome__description {
+    font-size: 11px;
+  }
+
+  .donor-period-control {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 8px;
+    margin-top: 13px;
+  }
+
+  .donor-period-tabs {
+    width: 100%;
+  }
+
+  .donor-period-tabs button {
+    flex: 1;
+    padding: 0 7px;
+    font-size: 9px;
+  }
+
+  .donor-welcome__actions {
+    flex-direction: column;
+  }
+
+  .donor-button {
+    min-height: 42px;
+    flex: initial;
+    font-size: 10px;
+  }
+
+  .donor-demo-notice {
+    font-size: 9px;
+  }
+
+  .donor-metrics {
+    gap: 8px;
+    margin-top: 12px;
+  }
+
+  .donor-metric-card {
+    min-height: 130px;
+    padding: 12px;
+  }
+
+  .donor-metric-card__icon {
+    width: 30px;
+    height: 30px;
+  }
+
+  .donor-metric-card__badge {
+    padding: 4px 6px;
+    font-size: 8px;
+  }
+
+  .donor-metric-card__value {
+    font-size: 22px;
+  }
+
+  .donor-metric-card__note {
+    align-items: flex-start;
+    font-size: 8px;
+    line-height: 1.4;
+  }
+
+  .donor-panel {
+    padding: 15px 13px;
+    border-radius: 14px;
+  }
+
+  .donor-panel-heading {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 9px;
+  }
+
+  .donor-panel-heading h2 {
+    font-size: 15px;
+  }
+
+  .donor-panel-heading p {
+    font-size: 9px;
+  }
+
+  .donor-category-grid {
+    grid-template-columns: 1fr;
+    gap: 7px;
+  }
+
+  .donor-category-card {
+    display: grid;
+    grid-template-columns: auto minmax(0, 1fr) auto;
+    align-items: center;
+    gap: 0 7px;
+    padding: 10px;
+  }
+
+  .donor-category-card > .donor-category-dot {
+    grid-row: span 2;
+    margin: 0;
+  }
+
+  .donor-category-card strong {
+    font-size: 9px;
+  }
+
+  .donor-category-card b {
+    grid-column: 3;
+    grid-row: 1 / span 2;
+    margin: 0;
+    font-size: 13px;
+  }
+
+  .donor-category-card small {
+    margin-top: 2px;
+  }
+
+  .donor-ledger-assurance {
+    align-items: flex-start;
+    flex-direction: column;
+    font-size: 8px;
+  }
+
+  .donor-ledger-assurance a {
+    margin-left: 20px;
+  }
+
+  .donor-priority-meta {
+    align-items: flex-start;
+    font-size: 8px;
+  }
+
+  .donor-priority-card h3 {
+    font-size: 11px;
+  }
+
+  .donor-priority-bottom {
+    align-items: flex-start;
+    flex-direction: column;
+    font-size: 8px;
+  }
+
+  .donor-impact-grid {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 10px;
+  }
+
+  .donor-impact-image-link {
+    height: 190px;
+  }
+
+  .donor-sample-label {
+    font-size: 7px;
+  }
+
+  .donor-ledger-filters {
+    justify-content: flex-start;
+  }
+
+  .donor-ledger-filters button {
+    min-height: 28px;
+    padding: 0 8px;
+    font-size: 8px;
+  }
+
+  .donor-ledger-footer {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .donor-escrow-banner {
+    align-items: flex-start;
+    flex-wrap: wrap;
+    gap: 10px;
+    padding: 16px;
+  }
+
+  .donor-escrow-banner__icon {
+    width: 36px;
+    height: 36px;
+  }
+
+  .donor-escrow-banner > div {
+    flex-basis: calc(100% - 50px);
+  }
+
+  .donor-escrow-banner h2 {
+    font-size: 12px;
+  }
+
+  .donor-escrow-banner > a {
+    margin-left: 46px;
+  }
+}
