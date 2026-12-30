@@ -1,0 +1,11 @@
+target/
+.env
+.env.*
+.git/
+.vscode/
+.settings/
+.classpath
+.project
+.DS_Store
+HELP.md
+mvnw.cmd
